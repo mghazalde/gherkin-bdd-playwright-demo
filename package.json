@@ -1,0 +1,19 @@
+{
+  "name": "gherkin-bdd-playwright-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Gherkin BDD demo: feature files, step definitions and page objects with Playwright and Allure",
+  "scripts": {
+    "bddgen": "bddgen",
+    "test": "bddgen && playwright test",
+    "report": "allure generate allure-results -o allure-report --clean"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "allure-commandline": "^2.32.0",
+    "allure-playwright": "^3.0.0",
+    "playwright-bdd": "^9.2.1",
+    "typescript": "^5.7.0"
+  }
+}
